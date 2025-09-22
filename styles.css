@@ -1,0 +1,57 @@
+
+
+
+body 
+    {font-family: "Helvetica Neue", sans-serif;
+    background-image: url(flowa.jpg);
+
+    }
+
+h1 
+    {font-family: "Garden Flower", system-ui;
+    letter-spacing: 3px;
+     color: #211c1b;
+     font-size: 36px;
+    } 
+
+h2
+    {font-family: "Verdana", sans-serif;
+        color: #fb8ce3;
+        padding: 5px;
+        padding-right: 100px;
+        letter-spacing: 0.25px;
+        }
+
+h2 span 
+    {  background-image: url(stars.png);
+        padding:5px;
+        border-width: 0.1px;
+        border-style: solid;
+        opacity: 100%;
+}
+
+
+.zoeimg
+{border-radius: 25px;
+ border-color: #fb8ce3;
+ border-width: 5px;
+ border-style: solid;
+ box-shadow: 5px 5px 25px 0.1px}
+
+ul li 
+    {  
+    list-style-image: url(dogbone.png);
+    }
+
+hr 
+    {   
+    height: 2px;
+    color: blue;
+    background: #fb8ce3;
+}
+
+.workex b {color: hotpink; opacity: 70%;}
+
+a:link, a:visited, a:active {color:#662485}
+
+a:hover {color:#662485}
